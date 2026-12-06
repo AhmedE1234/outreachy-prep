@@ -1,2 +1,8 @@
-# outreachy-pre
-My Outreachy data analysys preparation  repository
+# Outreachy Data Analysis Preparation
+
+This repository tracks my daily practical progress in Git, GitHub, Python, and data analysis for Outreachy.
+
+## Daily Focus
+- Git and GitHub workflow (`repository`, `commit`, `history`)
+- Python basics, data cleaning, and data visualization
+- Technical English practice

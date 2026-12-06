@@ -1,3 +1,4 @@
 Day 1: Created my first GitHub repository.
 Goal: Preparing for Outreachy data analysis internship.
 practicing Git commits and virsion history 
+Checking how version history works.
